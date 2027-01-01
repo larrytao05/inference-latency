@@ -1,0 +1,16 @@
+.local/
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.log
+*.safetensors
+*.gguf
+.DS_Store
+
+# Fresh measurements go here. The frozen sweep lives under results/raw/.
+results/*-20*T*Z.json

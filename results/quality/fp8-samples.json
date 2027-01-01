@@ -1,0 +1,34 @@
+{
+  "mode": "fp8",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "samples": [
+    {
+      "workload": "edit",
+      "output_tokens": 64,
+      "prompt_tokens": 154,
+      "prefix_check": true,
+      "text": "```python\ndef checkout(prices, discount):\n    subtotal = sum(prices)\n    subtotal = max(0, subtotal - discount)\n    tax = round(subtotal * 0.08, 2)\n    subtotal = round(subtotal + tax, 2)\n    if subtotal > 100"
+    },
+    {
+      "workload": "explain",
+      "output_tokens": 128,
+      "prompt_tokens": 65,
+      "prefix_check": null,
+      "text": "Binary Search is an efficient algorithm used to find the position of a target value within a sorted array. It works by repeatedly dividing the search interval in half. Here's a step-by-step explanation along with a concrete example:\n\n### Binary Search Algorithm\n\n1. **Initialization**: \n   - Start with two pointers: `left` at the beginning (index 0) and `right` at the end (index n-1).\n   \n2. **Comparison**:\n   - Calculate the middle index as `mid = left + (right - left) / 2`.\n   - Compare the element at `arr[mid]` with the target"
+    },
+    {
+      "workload": "long-explain",
+      "output_tokens": 128,
+      "prompt_tokens": 1557,
+      "prefix_check": null,
+      "text": "Binary Search Algorithm:\n\nThe Binary Search algorithm works on a sorted list of elements. It repeatedly divides the list into two halves until the target value is found or the subarray size becomes zero. Here's a step-by-step explanation along with an example using eight integers:\n\n### Example Array:\n```\n[1, 3, 5, 7, 9, 11, 13, 15]\n```\n\n### Target Value: `7`\n\n#### Step 1: Initial Setup\n- **Array**: `[1, 3, 5, 7, 9, 11, 1"
+    },
+    {
+      "workload": "copy",
+      "output_tokens": 64,
+      "prompt_tokens": 140,
+      "prefix_check": true,
+      "text": "The morning train left the station just as the rain began. Beside the tracks, a row of yellow houses reflected the light from the platform. A cyclist stopped under the bridge to fold a map and tuck it into her jacket. Across the river, workers were opening the doors of a small market. They set out"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "mode": "fp8",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "vllm_version": "0.20.2",
+  "recorded_at": "2026-12-31T22:56:08.550190+00:00",
+  "instruction": "Reply with only the answer, without explanation, quotes or final punctuation.\n",
+  "temperature": 0,
+  "max_tokens": 32,
+  "answers": [
+    {
+      "task": "math",
+      "question": "What is 38 + 47?",
+      "expected": "85",
+      "answer": "85",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "math",
+      "question": "Compute 144 divided by 12.",
+      "expected": "12",
+      "answer": "12",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "math",
+      "question": "What is 17 times 9?",
+      "expected": "153",
+      "answer": "153",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "math",
+      "question": "What is 15 percent of 240?",
+      "expected": "36",
+      "answer": "36",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "math",
+      "question": "A bag has 13 red and 8 blue marbles. I remove 5 blue. How many remain?",
+      "expected": "16",
+      "answer": "9",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "A train goes 90 km in 2 hours. Its average speed in km/h as a number?",
+      "expected": "45",
+      "answer": "45",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print([5, 8, 13, 21][-2])",
+      "expected": "13",
+      "answer": "9",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(len(set([2, 5, 2, 4, 4])))",
+      "expected": "3",
+      "answer": "3",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print('planet'[1:4])",
+      "expected": "lan",
+      "answer": "The output is 'en'.",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(29 % 6)",
+      "expected": "5",
+      "answer": "5",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(sum(range(1, 6)))",
+      "expected": "15",
+      "answer": "5",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print('ab' * 3)",
+      "expected": "ababab",
+      "answer": "abcabcabc",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Crates A, B, C weigh 7, 12, 9 kg respectively. Which letter is heaviest?",
+      "expected": "B",
+      "answer": "C",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Orders are 501:oak, 502:ash, 503:elm. Give the wood for order 502.",
+      "expected": "ash",
+      "answer": "Ash.",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Ivy came before Sam. Ray came before Ivy. Who came first?",
+      "expected": "Ray",
+      "answer": "Sam came first.",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Marta has key 27. Lee has key 41. Whose key number is 41?",
+      "expected": "Lee",
+      "answer": "Lee's key number is 41.",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Red is north, blue is west, yellow is south. Which color is west?",
+      "expected": "blue",
+      "answer": "Blue is west.",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Sorted array [1, 3, 7, 9, 14, 21]. What is the zero-based index of 9?",
+      "expected": "3",
+      "answer": "5",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Convert mixedCase to all uppercase.",
+      "expected": "MIXEDCASE",
+      "answer": "ALLUPPERCASE",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Replace the hyphen in blue-green with an underscore.",
+      "expected": "blue_green",
+      "answer": "blue_green",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "text",
+      "question": "What is the last word of 'the tall pine'?",
+      "expected": "pine",
+      "answer": "tree",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Join the strings north and west without a space.",
+      "expected": "northwest",
+      "answer": "northwest",
+      "finish_reason": "stop",
+      "match": true
+    },
+    {
+      "task": "text",
+      "question": "Reverse the letters in the word lamp.",
+      "expected": "pmal",
+      "answer": "map",
+      "finish_reason": "stop",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Remove every digit from a4b9c2.",
+      "expected": "abc",
+      "answer": "a b c 2",
+      "finish_reason": "stop",
+      "match": false
+    }
+  ]
+}

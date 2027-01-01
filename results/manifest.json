@@ -1,0 +1,104 @@
+{
+  "status": "completed",
+  "study": "Qwen2.5-1.5B-Instruct on one Radeon RX 9060 XT 16 GB (gfx1200)",
+  "version": "0.20.2",
+  "image": "vllm/vllm-openai-rocm:v0.20.2@sha256:e57241b32b416e1a6ec651cb1eb013f83fc710738d15b6328e0cdc428349f651",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "settings": {
+    "dtype": "bfloat16",
+    "kv_cache_dtype": "auto",
+    "max_model_len": 4096,
+    "max_num_seqs": 16,
+    "gpu_memory_utilization": 0.75,
+    "temperature": 0,
+    "speculative_config_for_ngram_only": {
+      "method": "ngram",
+      "num_speculative_tokens": 4,
+      "prompt_lookup_min": 2,
+      "prompt_lookup_max": 5
+    }
+  },
+  "checkpoint": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "format": "FP8 E4M3FN 128x128 blocks, dynamic activation",
+    "source_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "fp8_sha256": "984b83656cfd6a281346ccd093cafd68ce1a57a329070c000f26b8a48611c19c",
+    "projections": 196,
+    "max_relative_l2_error": 0.026562253013253212,
+    "bytes": 1777613568
+  },
+  "slo_ms": {
+    "first_text": 250,
+    "per_output_token": 50,
+    "end_to_end": 2000
+  },
+  "last_recorded_at_utc": "2027-01-01T03:22:30.658036+00:00",
+  "completed_conditions": 60,
+  "timed_requests": 5760,
+  "output_tokens": 380928,
+  "excluded_warmups": 608,
+  "by_mode": {
+    "bf16": {
+      "conditions": 15,
+      "timed_requests": 1440
+    },
+    "bf16-sync": {
+      "conditions": 15,
+      "timed_requests": 1440
+    },
+    "ngram": {
+      "conditions": 15,
+      "timed_requests": 1440
+    },
+    "fp8": {
+      "conditions": 15,
+      "timed_requests": 1440
+    }
+  },
+  "sweep_sha256": {
+    "results/raw/bf16-edit-localhost-20261231T184729Z.json": "e1af9ad87ed53e8e19dde5f42b756e401bc51e6eb36a3993f2f41fde1f1715b9",
+    "results/raw/bf16-explain-out128-20261231T185243Z.json": "5782514e87423fbc810010ae29d329dc4f4251549d8ae6fa335cd68905576c7c",
+    "results/raw/bf16-explain-out16-20261231T185232Z.json": "d8aef43e0f38cd498fe6172e8a6c4d91557dcdcfd6891115a6c2673d5a246285",
+    "results/raw/bf16-long-explain-out128-20261231T185432Z.json": "f3060d9a96eef7c43935c8e66d936979ef230101ea71ebee067519d5c06629b9",
+    "results/raw/bf16-long-explain-out16-20261231T185407Z.json": "1db75f9e835fee4a7246da892ceae071f835616c1e6e711aca37308ae989f464",
+    "results/raw/bf16-sync-edit-20261231T185733Z.json": "0f50f8881e80a3dd4efa24d84b372f221ea6d066104d5528e0dab049b3e8a6fb",
+    "results/raw/bf16-sync-explain-out128-20261231T221550Z.json": "bfb5cb09c344d268c97098a449eb17ad766f85d7a26dbaab6fe8439dd1f8cd1c",
+    "results/raw/bf16-sync-explain-out16-20261231T190250Z.json": "a92a2926a30c01f01f5e25ef3e9cd8a8502478218e7baf133c6ed860df16f135",
+    "results/raw/bf16-sync-long-explain-out128-20261231T221750Z.json": "5141b0e135c09cfabd3db9fc18805ffc09accb59cf5f7aada58b6611ba4db2dd",
+    "results/raw/bf16-sync-long-explain-out16-20261231T221725Z.json": "d84728c2fe3c750091244bf1803d4d113d7cd0efe36c32533562bad8badc07c1",
+    "results/raw/bf16-sync-traffic-20261231T185829Z.json": "9e24a36f9dd4243f207aa6d96fcefda495c2d445df769b508b56ecd42ac434de",
+    "results/raw/bf16-traffic-20261231T184827Z.json": "a873fdaaf27406e6b7158274eba9a8cb1ee163aa2f0f8211ef322519ffeb6409",
+    "results/raw/fp8-edit-20261231T230039Z.json": "c103867b68ec2d48b76b3dc72ead76c41461418728fdcddabfc771fb821221f2",
+    "results/raw/fp8-explain-out128-20270101T031925Z.json": "577a7f84d43d1d493f3877bce36b1320d4d412611f9f31ebf374348e9275a49f",
+    "results/raw/fp8-explain-out16-20261231T230454Z.json": "3a7ba5292f9ea3bd7e2e4252d712037613eefdbce2faf036d1e55593df2945f0",
+    "results/raw/fp8-long-explain-out128-20270101T032102Z.json": "e7ec38cce11e136b0a63cd34c38aa50e99fe5a143d1362924aa7a75cd848a8bd",
+    "results/raw/fp8-long-explain-out16-20270101T032041Z.json": "f924f76a60c193b38e1a4beefa83b7b4fef49c420705a4a30694a5e6ca176b53",
+    "results/raw/fp8-traffic-20261231T230124Z.json": "0db14a2ced8066e5631c4820ef10ade5c9f132f4ccdeced5b994799fc8517002",
+    "results/raw/ngram-edit-20261231T222112Z.json": "b4b2ad66da545596489c5a2d9bcc4aa8d07c7c41e5892a467d833c0297de7a70",
+    "results/raw/ngram-explain-out128-20261231T222836Z.json": "d73c8160962acd2d3c5c4b80ab2f78ad341ffd2975f0c2cd012d599c44e8f208",
+    "results/raw/ngram-explain-out16-20261231T222816Z.json": "35f1225b14ef0f0f21812a593bf39db40124da44e07bc45001457e479751a122",
+    "results/raw/ngram-long-explain-out128-20261231T223131Z.json": "68115af9a682b17befce2ab4f25c3ef3242dc28e23450a3c837b2df8a618ed97",
+    "results/raw/ngram-long-explain-out16-20261231T223058Z.json": "9cd4fb2144d2199e2b027464e458d9f92bef862fa12001fed159bd9e9f8521e9",
+    "results/raw/ngram-traffic-20261231T222201Z.json": "9dfe60f45372eb3b0d0e6fd2f869aec91b2567fb8d60da79398c2caff78c1d85"
+  },
+  "summary_sha256": "1f671486770291f6ca26165e3ced0be1dc7fcb31ab775e344adc4565d734fcfd",
+  "fp8_final_session": {
+    "actual_model_root": "/model-fp8",
+    "kernel": "TritonFp8BlockScaledMMKernel",
+    "method": "Fp8LinearMethod",
+    "async_scheduling": true,
+    "kv_tokens": 343104,
+    "load_gib": 2.03,
+    "smoke_passed": true,
+    "untimed_edit_checks_passed": {
+      "1": 8,
+      "4": 20,
+      "16": 16
+    },
+    "files": [
+      "fp8-explain-out128-20270101T031925Z.json",
+      "fp8-long-explain-out128-20270101T032102Z.json",
+      "fp8-long-explain-out16-20270101T032041Z.json"
+    ]
+  }
+}

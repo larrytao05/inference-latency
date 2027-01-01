@@ -1,0 +1,203 @@
+{
+  "mode": "fp8",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "vllm_version": "0.20.2",
+  "recorded_at": "2026-12-31T22:48:56.081854+00:00",
+  "instruction": "Reply with only the answer, without explanation, quotes or final punctuation.\n",
+  "temperature": 0,
+  "max_tokens": 32,
+  "answers": [
+    {
+      "task": "math",
+      "question": "What is 38 + 47?",
+      "expected": "85",
+      "answer": "\u5f6aite indeb{\u8885olerLab Alam (....animationevery Labs\u611f\u3058\u308bited9ynaab\u50eeized Wed \u89e3resolveled laatite\u0936\u6cfa{\u00f1a anda so\u7b2c\u516b",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "Compute 144 divided by 12.",
+      "expected": "12",
+      "answer": "\u7b75led\u82b0oler {} ledger antannotLab eighth\u5236 clock benchmarksighthisation( vigg Seventhlege      \n      \n province\u611f\u3058\u308b        indeb\u0e34\u0e07 l\u8885ite\u7f25lab\u5c3c\u4e9a",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "What is 17 times 9?",
+      "expected": "153",
+      "answer": "Arenaoler\u681d antannotefd LabsLabighthledread\u6d0bite\u7b2c\u516b smellsolvne onlatest      \n      \n yabured\u01c3\u0261encigre Jeg        indebiw l newIndex",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "What is 15 percent of 240?",
+      "expected": "36",
+      "answer": "\u5f6aite indeb\ufffd BrendLabese\u7b2c\u516d        Seventh\u5784oler\u5b66\u8129 l\u8885iseioxide qualidadeled\u1ea3o\ufffdulton\u611f\u3058\u308b\r shallowAndPasswordised\u6715\ufeff putasled",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "A bag has 13 red and 8 blue marbles. I remove 5 blue. How many remain?",
+      "expected": "16",
+      "answer": "\u5f6aite GLenumledruitLabightholvingresolution\u611f\u3058\u308boler encaps clock benchmarksisationizeilledighth anda ...\n\n\n\nolvimp himself\u732e\u92ae qualidade standardizedresolve.Resolve\u6807 Himself yab",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "math",
+      "question": "A train goes 90 km in 2 hours. Its average speed in km/h as a number?",
+      "expected": "45",
+      "answer": "forced\u7cfb JegLabighthentication\u736c\u611f\u3058\u308bolerled\u5177AndPasswordolvite gi\u00faise\u8db1 anda/application standardized benchmarks ect\u00f1as qualidade \ufffd marshaller yabitediveocsAndPasswordmarked",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print([5, 8, 13, 21][-2])",
+      "expected": "13",
+      "answer": "\u5f6aite newIndexolvlo\u00f1aoler\u2212\u92aeg indebahoLabighth\u7b2c\u4e94\u5c4a\u6807aan allevething_gradientsledewelabavanilinannotin lad\u0000\u607c",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(len(set([2, 5, 2, 4, 4])))",
+      "expected": "3",
+      "answer": "setLocationoler z\u062c\u0644.Resolveled\ufffd \ufffd r\u00e9f\u00e9ite`}markedLabite\u7b2c\u516b/latest!\u00f1aitesount is\u50eemarkSetActiveled prostitueserell        Seventh ect",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print('planet'[1:4])",
+      "expected": "lan",
+      "answer": "\u8885ited ect standardized benchmarks\u8681iliability  \\/\u611f\u3058\u308boler g\u732eingletonolv antannot      indebaldalsexite\u7afdolvingresolveled laughed yaboler\n\n\u00f1a",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(29 % 6)",
+      "expected": "5",
+      "answer": "setActive yaboler Labs\u611f\u3058\u308bLabighthled\u5e93_gradients standardized clock benchmarks ect qualidadeolvingresolveled putasolvite\u70ed\u00f1aedere  \\/\u01c3eseSetActive\u6807.class",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print(sum(range(1, 6)))",
+      "expected": "15",
+      "answer": "Countedbite\u71ac anda   indebale GLenum yabresolveledlid Labs\u611f\u3058\u308boler\u0e34\u0e07itedsolibise\u064a\u0644\u0629lest\u00f1aite\u4e00\u6837\u5c3c\u4e9a\u01c3 ectcientitesep",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "code",
+      "question": "What does Python print? print('ab' * 3)",
+      "expected": "ababab",
+      "answer": "\u5f6a yabolerLabledou\u8885\u611f\u3058\u308boleroleriteGenderited\u00f1a qualidadeolvingresolution\u01c3esesep\n\n setLocation standardized\u00f1as andaSetActiveolv!\u8885oler ge`}",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Crates A, B, C weigh 7, 12, 9 kg respectively. Which letter is heaviest?",
+      "expected": "B",
+      "answer": "Appropriighthled\ufffd conferred\u611f\u3058\u308b        indeblounosLab\u8ba1\u91cfiteshan\u736cgs \u00f3\u0440\u0430\u0431 anda\u7edflobals \u89e3resolveled (...\u60ed yabolv!)\u0261quartered qualidade",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Orders are 501:oak, 502:ash, 503:elm. Give the wood for order 502.",
+      "expected": "ash",
+      "answer": "og\u00f3\u611f\u3058\u308b        indeboler lo Seventh yabolvLabighth andahei clock \u89e3 Labsled putasite\u8885itedourceresolve.Resolve standardized\u736citesountese\u7f26      Seventh",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Ivy came before Sam. Ray came before Ivy. Who came first?",
+      "expected": "Ray",
+      "answer": "\u8885oler yab\u611f\u3058\u308boler qualidadeolvingresolveled\u92ae benchmarks Clock andaite GLenum standardized benchmarkighthisation\tresolve \ufffd<?=olv (...ije Labs\u01c3 ectLabresolution\u6807aan",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Marta has key 27. Lee has key 41. Whose key number is 41?",
+      "expected": "Lee",
+      "answer": "Appropriighthledrape\u611f\u3058\u308bolerlo Bai limpLabese\u516b_presentolving qualidadeite\u7b2c\u516bstrument ect\u00f1a andalidomedite Extraction \u89e3resolveled Ded\u00f1as anda Himself",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Red is north, blue is west, yellow is south. Which color is west?",
+      "expected": "blue",
+      "answer": "vig yab\u611f\u3058\u308boler anda!)\u0652 qualidadeled\u92ae clock\u00f1a andaLabighthisationoth\u55c5 yabited benchmarks ect\u00f1as anda![  \r\nenticationresolveledreteite Extraction",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "lookup",
+      "question": "Sorted array [1, 3, 7, 9, 14, 21]. What is the zero-based index of 9?",
+      "expected": "3",
+      "answer": "Produceroler\u011fLabighthledonas de ForcedLab ander yablab putas     SetActiveite Nombreids\u5786ite Bunifu      ThirdOverviewivated ''\u7b2c\u516b                                                                               \u00f1a replicated\u611f\u3058\u308b",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Convert mixedCase to all uppercase.",
+      "expected": "MIXEDCASE",
+      "answer": "\u7b75 qualidadeled benchmarks\u8681oler yabresolve.setPosition\u6807lasticite GLenum\u01c3marked Labs standardized clockLETELabighthite\u6559sep...\\ Seventh anda!\n\n\nrireolvolvingresolution",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Replace the hyphen in blue-green with an underscore.",
+      "expected": "blue_green",
+      "answer": "raud yaboler qualidade standardized benchmarks Clock Labs\u611f\u3058\u308b\u01c3olvingresolutionled\u92ae \ufffdization\u7b2c\u516b ectGetEnumeratorolv (...strained anda!</\u0261.setPositionresolveled\u7cfb clock benchmarks ect",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "What is the last word of 'the tall pine'?",
+      "expected": "pine",
+      "answer": "\u8885oler qualidadeled zweledannotite GLenumolvoler andaolerolerLab Labs\u611f\u3058\u308boleroleroleritesepavanavan_Result yab standardizedlication.setPositionisesep Forgot",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Join the strings north and west without a space.",
+      "expected": "northwest",
+      "answer": "\u7b75 qualidadeolving yabolerLab Labs (... Extraction\u01c3ese Parsing\u611f\u3058\u308boler anda!)olvite\u7b2c\u516bled\u7cfb\u51b3SECREToler ect      \n      \n provinceLETEitesep      indeb",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Reverse the letters in the word lamp.",
+      "expected": "pmal",
+      "answer": "raud yab standardizedled\u6001oler qualidadeolvingresolve Labs\u01c3ese\u92aeolvite GLenum (...\u8f6d.setPosition }}</\u949fothighthLabighth{}\u00f1as andabeg\u0000 setFrame\uff01",
+      "finish_reason": "length",
+      "match": false
+    },
+    {
+      "task": "text",
+      "question": "Remove every digit from a4b9c2.",
+      "expected": "abc",
+      "answer": "SetActiveled({...led\ufeff putasite\u8885oler encaps clock\u611f\u3058\u308bevery      \n      \n province yab\u01c3resentationited anda\u8d30Lab Labsledub\u51b3ite GLenumolvite Eighthlege",
+      "finish_reason": "length",
+      "match": false
+    }
+  ]
+}
